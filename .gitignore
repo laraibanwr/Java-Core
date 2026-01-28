@@ -1,0 +1,29 @@
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ===== Java =====
+*.class
+*.log
+
+# ===== Build tools =====
+# Maven
+target/
+
+# Gradle
+.gradle/
+build/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Environment files =====
+.env
+
+# ===== Crash logs =====
+hs_err_pid*
+replay_pid*
